@@ -1,0 +1,17 @@
+﻿# Development Tools
+tools/
+*.exe
+*.zip
+*.jar
+bfg.jar
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
