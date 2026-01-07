@@ -1,9 +1,9 @@
 # METALINK APP 项目详细资料文档
 
-**文档版本**: v1.1.0
+**文档版本**: v1.2.0
 **创建日期**: 2026-01-07
 **最后更新**: 2026-01-07
-**文档状态**: 已完成 Git 初始化
+**文档状态**: Git 推送成功 ✅
 **密级**: 内部
 
 ---
@@ -12,10 +12,21 @@
 
 | 项目 | 值 |
 |------|-----|
-| 仓库地址 | https://github.com/liping-wang99/METALINK.git |
+| 仓库地址 (HTTPS) | https://github.com/liping-wang99/METALINK.git |
+| 仓库地址 (SSH) | git@github.com:liping-wang99/METALINK.git |
 | 分支 | main |
 | 本地路径 | D:\www\METALINKAPP |
 | 远程仓库 | liping-wang99/METALINK |
+| SSH 密钥 | METALINK-DEV (ED25519) |
+| 最后推送 | 2026-01-07 |
+
+## 提交历史
+
+| 提交 ID | 消息 | 时间 |
+|---------|------|------|
+| b569f42 | feat: 添加 GitHub Actions CI/CD 工作流 | 刚刚 |
+| 2f928bd | feat: 添加新功能 | 之前 |
+| 6fcc155 | chore: initial commit | 初始化 |
 
 ---
 
