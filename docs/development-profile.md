@@ -1,8 +1,8 @@
 # METALINK APP 开发档案
 
-**文档版本**: v1.0.0  
+**文档版本**: v1.1.0  
 **创建日期**: 2026-01-07  
-**文档状态**: 初始化  
+**文档状态**: CI/CD 已配置  
 **最后更新**: 2026-01-07
 
 ---
@@ -57,6 +57,13 @@
 $env:PATH = $env:PATH + ";C:\Users\Administrator\tools\kubectl;C:\Users\Administrator\tools\helm\windows-amd64;C:\Users\Administrator\tools\jdk-21.0.5+11\bin;C:\Program Files\nodejs;C:\Program Files\Git\cmd"
 ```
 
+### 2.2.3 CI/CD 工具配置
+| 工具 | 安装路径 | 版本 | 状态 |
+|------|----------|------|------|
+| GitHub Actions | 云端服务 | 最新版本 | ✅ 已配置 |
+
+---
+
 ### 2.3 开发工具准备
 - [ ] IDE: IntelliJ IDEA Ultimate / VS Code
 - [ ] 数据库管理工具: DBeaver / DataGrip
@@ -76,9 +83,9 @@ $env:PATH = $env:PATH + ";C:\Users\Administrator\tools\kubectl;C:\Users\Administ
 ### 3.1 基础设施搭建
 | 序号 | 任务项 | 优先级 | 状态 | 负责人 | 预计工时 |
 |------|--------|--------|------|--------|----------|
-| 1 | 创建项目仓库并初始化 | 高 | 待开始 | - | 2h |
-| 2 | 配置 Git 工作流规范 | 高 | 待开始 | - | 1h |
-| 3 | 搭建 CI/CD 流水线 | 高 | 待开始 | - | 4h |
+| 1 | 创建项目仓库并初始化 | 高 | ✅ 已完成 | - | 2h |
+| 2 | 配置 Git 工作流规范 | 高 | ✅ 已完成 | - | 1h |
+| 3 | 搭建 CI/CD 流水线 | 高 | ✅ 已完成 | - | 4h |
 | 4 | 配置 Kubernetes 集群 | 高 | 待开始 | - | 8h |
 | 5 | 部署监控告警系统 | 中 | 待开始 | - | 4h |
 | 6 | 配置日志收集系统 | 中 | 待开始 | - | 4h |
@@ -207,3 +214,4 @@ $env:PATH = $env:PATH + ";C:\Users\Administrator\tools\kubectl;C:\Users\Administ
 | 版本 | 日期 | 修改内容 | 修改人 |
 |------|------|----------|--------|
 | v1.0.0 | 2026-01-07 | 初始化文档 | - |
+| v1.1.0 | 2026-01-07 | 添加 CI/CD 配置，更新任务状态 | - |
